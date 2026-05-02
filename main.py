@@ -41,7 +41,7 @@ def throve_dices():
         elif dice==3:print(dice_3)
         elif dice==4:print(dice_4)
         elif dice==5:print(dice_5)
-        elif dice==6:print(dice_6)
+        else:print(dice_6)
     print("\n",50*"-","\n")
     return average(dices)
 
@@ -60,7 +60,7 @@ def show_points():
     print("\n",50*"-","\n")
 
 """Function for choosing winner"""
-def chose_winner():
+def choose_winner():
     if p1_points>p2_points:
         print(f"{p1_name} is winner!")
     elif p1_points==p2_points:
@@ -74,7 +74,7 @@ def main():
     ask_name()
     throve_dices_for_each_players()
     show_points()
-    chose_winner()
+    choose_winner()
 
 """When start"""
 main()
